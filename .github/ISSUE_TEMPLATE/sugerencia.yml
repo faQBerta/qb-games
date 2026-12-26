@@ -1,0 +1,19 @@
+name: Sugerir un cambio
+description: Una idea para mejorar un juego
+labels: [sugerencia]
+body:
+  - type: dropdown
+    id: juego
+    attributes:
+      label: ¿Qué juego?
+      options: [Ruinas & Reliquias, Vigilia]
+    validations: {required: true}
+  - type: textarea
+    id: idea
+    attributes:
+      label: ¿Qué cambiarías?
+    validations: {required: true}
+  - type: textarea
+    id: motivo
+    attributes:
+      label: ¿Qué te pasó jugando que te dio la idea?

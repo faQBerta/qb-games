@@ -1,0 +1,41 @@
+name: Avisar de una falla
+description: Algo no anduvo como esperabas
+labels: [falla]
+body:
+  - type: markdown
+    attributes:
+      value: "¡Gracias por avisar! Este mensaje es público: no pongas datos personales."
+  - type: dropdown
+    id: juego
+    attributes:
+      label: ¿Qué juego?
+      options: [Ruinas & Reliquias, Vigilia]
+    validations: {required: true}
+  - type: input
+    id: version
+    attributes:
+      label: Versión
+      description: Está en la primera línea de LEEME.txt y en el nombre del zip.
+      placeholder: "Ejemplo: 2026.12.26"
+    validations: {required: true}
+  - type: textarea
+    id: paso
+    attributes:
+      label: ¿Qué pasó?
+      description: Contá qué estabas haciendo justo antes. Si tenés una captura, arrastrala acá.
+    validations: {required: true}
+  - type: textarea
+    id: esperado
+    attributes:
+      label: ¿Qué esperabas que pasara?
+  - type: dropdown
+    id: gravedad
+    attributes:
+      label: ¿Pudiste seguir jugando?
+      options: ["Sí, sin problema", "Sí, pero molestó", "No, tuve que reiniciar", "No pude ni empezar"]
+    validations: {required: true}
+  - type: input
+    id: equipo
+    attributes:
+      label: ¿Con qué computadora y navegador?
+      placeholder: "Ejemplo: Windows 11, Chrome"
